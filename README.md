@@ -10,6 +10,7 @@ License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Display WordPress plugins that you currently have (both active and inactive) onto a post/page.
+
 ## Description
 WP-PluginsUsed lists the plugins your site has installed, split into active and
 inactive, on any post or page you like. It reads what is really in
